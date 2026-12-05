@@ -3,6 +3,14 @@
 All notable changes to CloudScale Analytics are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [2.9.525] - 2026-12-05
+
+### Fixed
+- The 28 Days Site Health card and the dashboard widget's 30-day comparison showed "Insufficient Data" on sites with months of history. The `%i` conversion in 2.9.516 passed the table name in a date slot of `cspv_rolling_28d_views()`, so the query failed and the prior period read as zero.
+
+### Security
+- Telegram settings card escapes its `data-set` attribute.
+
 ## [2.9.524] - 2026-11-15
 
 ### Security

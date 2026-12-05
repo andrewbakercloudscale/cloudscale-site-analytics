@@ -1452,7 +1452,7 @@ class CSPV_Telegram {
 					<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
 						<input type="password" id="cs-telegram-token"
 						       value=""
-						       data-set="<?php echo $token_set ? '1' : '0'; ?>"
+						       data-set="<?php echo esc_attr( $token_set ? '1' : '0' ); ?>"
 						       placeholder="<?php echo esc_attr( $token_set ? 'Saved. Paste a new token to replace it' : '123456789:ABCdefGhI...' ); ?>"
 						       autocomplete="off" style="width:100%;max-width:300px;padding:4px 8px;height:32px;">
 						<button type="button" id="cs-telegram-token-toggle" class="button" style="height:32px;padding:0 10px;font-size:0.82rem;">

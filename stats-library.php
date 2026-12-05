@@ -376,7 +376,7 @@ function cspv_rolling_28d_views() {
             COALESCE(SUM(CASE WHEN viewed_at >= %s               THEN view_count END), 0) AS current_28d,
             COALESCE(SUM(CASE WHEN viewed_at BETWEEN %s AND %s   THEN view_count END), 0) AS prior_28d
          FROM %i WHERE viewed_at >= %s',
-        $table, $curr_s, $prev_s, $prev_e, $prev_s
+        $curr_s, $prev_s, $prev_e, $table, $prev_s // Placeholder order: %i comes fourth, after the three CASE dates.
     ) );
 
     $cache = array(
